@@ -1,0 +1,10 @@
+[project]
+name = "aucpeakfitter"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "lmfit",
+    "numpy",
+    "pyqtgraph",
+    "pyside6",
+]

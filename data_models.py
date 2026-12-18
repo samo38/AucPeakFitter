@@ -221,7 +221,7 @@ class DataModel:
         x2 = self.data.x_trim[-1]
         x = self.data.x_trim
         xx = np.linspace(x1, x2, N_POINTS)
-        y = np.zeros(len(x), dtype=np.float)
+        y = np.zeros(len(x), dtype=float)
         model = False
         for func in self.model:
             # func = Function()
